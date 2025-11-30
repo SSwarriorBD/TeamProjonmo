@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Team Projonmo</title>
+
+  <!-- your stylesheet (keep as-is) -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- FINISHER HEADER / HERO -->
+  <header class="header finisher-header" role="back">
+<section class="hero-page">
+      <nav aria-label="Main navigation">
+      <div class="logo">Team Projonmo</div>
+
+      <button class="menu-btn" aria-expanded="false" aria-controls="navLinks" onclick="toggleMenu()" style="background-color: rgba(255, 255, 255, 0.05); box-shadow: none;">☰</button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#hero">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#news">News</a>
+      </div>
+
+      <div class="btn">
+        <a href="#contact">Contact</a>
+        <a href="#survey">Survey</a>
+      </div>
+    </nav>
+
+    <div class="hero" id="hero" role="region" aria-label="Hero section">
+      <div class="hero-text">
+        <h1>Team <span id="typing" aria-live="polite"></span></h1>
+        <p class="hero-subtext">Where Engineering Meets Imagination</p>
+        <div class="neon-line" aria-hidden="true"></div>
+      </div>
+
+      <div class="hero-buttons" role="toolbar" aria-label="Hero actions">
+        <a class="btn-fill" href="#contact">Join Us</a>
+        <a class="btn-outline" href="#projects">Gallery</a>
+      </div>
+    </div>
+</section>
+
+  <!-- TECHNOLOGY / STATS -->
+  <section class="tech-stats-section" aria-labelledby="stats-title">
+    <h2 id="stats-title" class="sr-only">Team Stats</h2>
+
+    <div class="tech-stats" role="region" aria-label="Team statistics">
+      <div class="stat-box" aria-hidden="false">
+        <h2 class="counter" data-value="37">0</h2>
+        <p>Projects Completed</p>
+      </div>
+
+      <div class="stat-box">
+        <h2 class="counter" data-value="12">0</h2>
+        <p>Robotics Awards</p>
+      </div>
+
+      <div class="stat-box">
+        <h2 class="counter" data-value="17">0</h2>
+        <p>Active Members</p>
+      </div>
+
+      <div class="stat-box">
+        <h2 class="counter" data-value="4">0</h2>
+        <p>Years of Innovation</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects" id="projects" aria-labelledby="projects-title">
+    <h2 id="projects-title" class="section-title">Our Projects</h2>
+
+    <div class="project-container" role="list">
+      <article class="project-card" role="listitem" aria-labelledby="proj1-title">
+        <div class="project-icon" aria-hidden="true">🚀</div>
+        <h3 id="proj1-title">Rover 14K</h3>
+        <p>An advanced agricultural rover with fire detection, toxic gas sensing, moisture reading, and Bluetooth control.</p>
+
+        <div class="tags" aria-hidden="true">
+          <span>Robotics</span>
+          <span>Arduino</span>
+          <span>Automation</span>
+        </div>
+
+        <a class="btn-project" href="#">View More</a>
+      </article>
+
+      <article class="project-card" role="listitem" aria-labelledby="proj2-title">
+        <div class="project-icon" aria-hidden="true">🤖</div>
+        <h3 id="proj2-title">Rescue Mission Bot</h3>
+        <p>Sound, fire & temperature detection bot for disaster rescue operations.</p>
+
+        <div class="tags" aria-hidden="true">
+          <span>Sensors</span>
+          <span>Fire Safety</span>
+          <span>Mission Bot</span>
+        </div>
+
+        <a class="btn-project" href="#">View More</a>
+      </article>
+
+      <article class="project-card" role="listitem" aria-labelledby="proj3-title">
+        <div class="project-icon" aria-hidden="true">🛰️</div>
+        <h3 id="proj3-title">Space Rover BDRO</h3>
+        <p>Autonomous rover for BDRO 2025, equipped with space-themed tasks & AI vision.</p>
+
+        <div class="tags" aria-hidden="true">
+          <span>BDRO</span>
+          <span>AI Vision</span>
+          <span>Rover</span>
+        </div>
+
+        <a class="btn-project" href="#">View More</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS TIMELINE -->
+  <section class="achievements-section" id="achievements" aria-labelledby="achieve-title">
+    <h2 id="achieve-title" class="achieve-title">OUR ACHIEVEMENTS</h2>
+
+    <div class="achieve-timeline" role="list">
+      <div class="achieve-item reveal" role="listitem">
+        <div class="dot" aria-hidden="true"></div>
+        <h3>🏆 National Robotics Champion 2024</h3>
+        <p>Ranked 1st place among 120+ teams in Bangladesh with our Autonomous Drone System.</p>
+      </div>
+
+      <div class="achieve-item reveal" role="listitem">
+        <div class="dot" aria-hidden="true"></div>
+        <h3>🤖 Asia Tech Robotics Expo Finalist</h3>
+        <p>Showcased our Vision Recognition Bot in Singapore Robotics Expo.</p>
+      </div>
+
+      <div class="achieve-item reveal" role="listitem">
+        <div class="dot" aria-hidden="true"></div>
+        <h3>🚀 Innovators Award – Youth Tech Bangladesh</h3>
+        <p>Recognized for developing the Rover-14K agricultural automation robot.</p>
+      </div>
+
+      <div class="achieve-item reveal" role="listitem">
+        <div class="dot" aria-hidden="true"></div>
+        <h3>🌱 Smart Farming Challenge Winner</h3>
+        <p>Won 1st prize for sustainable robotic solutions in agriculture.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact-section" id="contact" aria-labelledby="contact-title">
+    <h2 id="contact-title" class="contact-title">CONTACT US</h2>
+    <p class="contact-subtitle">Have questions? Want to collaborate? Want to join Team Projonmo?</p>
+
+    <div class="contact-container">
+      <!-- Info Card -->
+      <div class="contact-info" aria-label="Contact information">
+        <h3>Reach Us</h3>
+        <p><span class="icon" aria-hidden="true">📍</span> Dhaka, Bangladesh</p>
+        <p><span class="icon" aria-hidden="true">📞</span> +880 1234 567 890</p>
+        <p><span class="icon" aria-hidden="true">✉️</span> teamprojonmo@gmail.com</p>
+
+        <h3>Social Links</h3>
+        <div class="social-links" aria-label="Social links">
+          <a class="social" href="#" aria-label="Website">🌐</a>
+          <a class="social" href="#" aria-label="Instagram">📷</a>
+          <a class="social" href="#" aria-label="YouTube">🎥</a>
+          <a class="social" href="#" aria-label="Twitter">🐦</a>
+        </div>
+      </div>
+
+      <!-- Form -->
+      <form class="contact-form" action="#" method="post" aria-label="Contact form">
+        <div class="input-box">
+          <input type="text" id="name" name="name" required />
+          <label for="name">Your Name</label>
+        </div>
+
+        <div class="input-box">
+          <input type="email" id="email" name="email" required />
+          <label for="email">Email Address</label>
+        </div>
+
+        <div class="input-box textarea">
+          <textarea id="message" name="message" required></textarea>
+          <label for="message">Your Message</label>
+        </div>
+
+        <button type="submit" class="contact-btn">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- custom cursor element (JS will control it) -->
+  <div class="custom-cursor" aria-hidden="true"></div>
+<div class="finisher-wrapper">
+</div>
+
+    </header>
+<footer class="footer-v2">
+    
+    <div class="footer-particles"></div>
+
+    <div class="footer-container">
+
+        <div class="footer-left reveal">
+            <h2>Team Projonmo</h2>
+            <p>Pioneering robotics, automation & future technologies with passion and vision.</p>
+        </div>
+
+        <div class="footer-links reveal">
+            <h3>Quick Links</h3>
+            <a href="#home" class="glitch-link">Home</a>
+            <a href="#projects" class="glitch-link">Projects</a>
+            <a href="#achievements" class="glitch-link">Achievements</a>
+            <a href="#contact" class="glitch-link">Contact</a>
+        </div>
+
+        <div class="footer-social reveal">
+            <h3>Follow Us</h3>
+            <div class="social-icons">
+                <a href="#" class="social-btn">🌐</a>
+                <a href="#" class="social-btn">📷</a>
+                <a href="#" class="social-btn">🎥</a>
+                <a href="#" class="social-btn">🐦</a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">© 2025 Team Projonmo — Engineering The Next Era</div>
+</footer>
+<section class="next-section">
+</section>
+
+  <!-- finisher header script — keep if you're using finisher-header.es5.min.js -->
+  <script src="finisher-header.es5.min.js" defer></script>
+
+  <!-- your script file (keeps behavior: typing, counters, cursor, observers) -->
+  <script src="script.js" defer></script>
+</body>
+</html>
